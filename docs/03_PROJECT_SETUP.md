@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Repo | `github.com/kishank00172/mvp-admin` (private) |
+| Repo (public) | https://github.com/kishank00172/mvp-admin-ui |
 | Language | Java 100% |
 | UI stack | AndroidX AppCompat + Material 3 (`appcompat:1.7.0`, `material:1.12.0`) |
 | Build | Gradle 8.9 · AGP 8.5.2 |

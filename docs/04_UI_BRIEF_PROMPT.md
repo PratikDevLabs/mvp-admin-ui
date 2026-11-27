@@ -50,7 +50,7 @@ Sath me:
 - buildable project (./gradlew assembleDebug chal jaye)
 - ek short notes file: kya banaya, kaunse naye files, kya test kiya
 
-Repo: github.com/kishank00172/mvp-admin (private — access le lena)
+Repo (public, isi ka pura code): https://github.com/kishank00172/mvp-admin-ui
 ```
 
 ---
@@ -61,6 +61,7 @@ Repo: github.com/kishank00172/mvp-admin (private — access le lena)
 |---|---|
 | `docs/` | ye 4 docs |
 | `project/` | pura Android source (build karne layak) |
+| — | GitHub: https://github.com/kishank00172/mvp-admin-ui |
 | `samples/` | server ke real response samples (JSON) |
 | `tools/api_probe.py` | API test script |
 

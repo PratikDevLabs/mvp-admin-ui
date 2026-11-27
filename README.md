@@ -1,6 +1,9 @@
 # Mvp Admin — UI Handover Pack
 
 > ℹ️ **PUBLIC UI-DEV COPY** — secrets/keystore/asli user-data nahi hai (samples anonymized).
+>
+> 🔗 **Repo:** https://github.com/kishank00172/mvp-admin-ui
+> (yahi content GitHub par bhi hai — zip ya repo, jo aasan lage)
 
 
 Ye folder app ka pura context deta hai — app kya karti hai, kaunsa data available hai,
