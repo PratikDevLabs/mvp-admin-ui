@@ -1,0 +1,39 @@
+{
+  "note": "OthersData.php action=root (complete)  [PUBLIC COPY: saare keys/order-ids/devices fake (anonymized) hain]",
+  "flat": {
+    "OTHERS/DATA/ForceUninstall": "true",
+    "OTHERS/DATA/GetKeyLink": "https://mvphack.in/FileManager/MyUploads/20261122_224148_22_11_2026_10_42_pm_7216.jpg",
+    "OTHERS/DATA/HowToGetKeyLink": "https://youtube.com/shorts/GC9SlTrxYxg",
+    "OTHERS/DATA/IsMaintenance": "false",
+    "OTHERS/DATA/MaintenanceMessage": "🔥OB 55 UPDATE\n🔥PLEASE WAIT FEW HOURS",
+    "OTHERS/DATA/Notice": "MAIN ID FULL SAFE HOLOGRAM",
+    "OTHERS/DATA/SetupVideoLink": "https://youtu.be/m7X2Qm_9tyY",
+    "OTHERS/DATA/ShizuDownLink": "https://technewsai.in/MvpHologramPro/FileManager/MyUploads/ShizukuV13_17_07_2026_07_00_pm_7760.apk",
+    "OTHERS/DATA/UninstallMessage": "Please Uninstall Old Version Apk",
+    "OTHERS/DATA/UninstallPackage": "com.sjwkwijs",
+    "OTHERS/DATA/UpdateLink": "https://mvphack.in/FileManager/MyUploads/MvpHologramProV14_3_28092026_17_09_12.apk",
+    "OTHERS/DATA/UpdateMessage": "🔥Payment System Fixed",
+    "OTHERS/DATA/UpdateMethod": "inApp",
+    "OTHERS/DATA/UpdateVersion": "14.3"
+  },
+  "nested": {
+    "OTHERS": {
+      "DATA": {
+        "ForceUninstall": "true",
+        "GetKeyLink": "https://mvphack.in/FileManager/MyUploads/20261122_224148_22_11_2026_10_42_pm_7216.jpg",
+        "HowToGetKeyLink": "https://youtube.com/shorts/GC9SlTrxYxg",
+        "IsMaintenance": "false",
+        "MaintenanceMessage": "🔥OB 55 UPDATE\n🔥PLEASE WAIT FEW HOURS",
+        "Notice": "MAIN ID FULL SAFE HOLOGRAM",
+        "SetupVideoLink": "https://youtu.be/m7X2Qm_9tyY",
+        "ShizuDownLink": "https://technewsai.in/MvpHologramPro/FileManager/MyUploads/ShizukuV13_17_07_2026_07_00_pm_7760.apk",
+        "UninstallMessage": "Please Uninstall Old Version Apk",
+        "UninstallPackage": "com.sjwkwijs",
+        "UpdateLink": "https://mvphack.in/FileManager/MyUploads/MvpHologramProV14_3_28092026_17_09_12.apk",
+        "UpdateMessage": "🔥Payment System Fixed",
+        "UpdateMethod": "inApp",
+        "UpdateVersion": "14.3"
+      }
+    }
+  }
+}

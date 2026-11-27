@@ -1,0 +1,77 @@
+{
+  "note": "LoginData.php action=root ka trimmed sample (3 keys, real data)  [PUBLIC COPY: saare keys/order-ids/devices fake (anonymized) hain]",
+  "flat": {
+    "LOGIN/KEY/demo000000000000/CreateBy": "user",
+    "LOGIN/KEY/demo000000000000/DeviceLimit": "1",
+    "LOGIN/KEY/demo000000000000/IsCharHolo": "true",
+    "LOGIN/KEY/demo000000000000/IsGunHolo": "true",
+    "LOGIN/KEY/demo000000000000/IsKeyExpired": "false",
+    "LOGIN/KEY/demo000000000000/IsVip": "all",
+    "LOGIN/KEY/demo000000000000/LoginKey": "demo000000000000",
+    "LOGIN/KEY/demo000000000000/OrderId": "ORD_MHP_DEMO",
+    "LOGIN/KEY/demo000000000000/Status": "active",
+    "LOGIN/KEY/demo000000000000/Validity": "demo000400000000",
+    "LOGIN/KEY/demo000100000000/CreateBy": "user",
+    "LOGIN/KEY/demo000100000000/DeviceLimit": "1",
+    "LOGIN/KEY/demo000100000000/IsCharHolo": "true",
+    "LOGIN/KEY/demo000100000000/IsGunHolo": "true",
+    "LOGIN/KEY/demo000100000000/IsKeyExpired": "false",
+    "LOGIN/KEY/demo000100000000/IsVip": "all",
+    "LOGIN/KEY/demo000100000000/LoginKey": "demo000100000000",
+    "LOGIN/KEY/demo000100000000/OrderId": "ORD_MHP_DEMO",
+    "LOGIN/KEY/demo000100000000/Status": "active",
+    "LOGIN/KEY/demo000100000000/Validity": "86400000",
+    "LOGIN/KEY/demo000200000000/CreateBy": "user",
+    "LOGIN/KEY/demo000200000000/DeviceLimit": "1",
+    "LOGIN/KEY/demo000200000000/IsCharHolo": "true",
+    "LOGIN/KEY/demo000200000000/IsGunHolo": "true",
+    "LOGIN/KEY/demo000200000000/IsKeyExpired": "false",
+    "LOGIN/KEY/demo000200000000/IsVip": "all",
+    "LOGIN/KEY/demo000200000000/LoginKey": "demo000200000000",
+    "LOGIN/KEY/demo000200000000/OrderId": "ORD_MHP_DEMO",
+    "LOGIN/KEY/demo000200000000/Status": "active",
+    "LOGIN/KEY/demo000200000000/Validity": "demo000300000000"
+  },
+  "nested": {
+    "LOGIN": {
+      "KEY": {
+        "demo000000000000": {
+          "CreateBy": "user",
+          "DeviceLimit": "1",
+          "IsCharHolo": "true",
+          "IsGunHolo": "true",
+          "IsKeyExpired": "false",
+          "IsVip": "all",
+          "LoginKey": "demo000000000000",
+          "OrderId": "ORD_MHP_DEMO",
+          "Status": "active",
+          "Validity": "demo000400000000"
+        },
+        "demo000100000000": {
+          "CreateBy": "user",
+          "DeviceLimit": "1",
+          "IsCharHolo": "true",
+          "IsGunHolo": "true",
+          "IsKeyExpired": "false",
+          "IsVip": "all",
+          "LoginKey": "demo000100000000",
+          "OrderId": "ORD_MHP_DEMO",
+          "Status": "active",
+          "Validity": "86400000"
+        },
+        "demo000200000000": {
+          "CreateBy": "user",
+          "DeviceLimit": "1",
+          "IsCharHolo": "true",
+          "IsGunHolo": "true",
+          "IsKeyExpired": "false",
+          "IsVip": "all",
+          "LoginKey": "demo000200000000",
+          "OrderId": "ORD_MHP_DEMO",
+          "Status": "active",
+          "Validity": "demo000300000000"
+        }
+      }
+    }
+  }
+}

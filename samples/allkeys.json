@@ -1,0 +1,41 @@
+{
+  "note": "AllKeyListData.php action=root (first 8 of 313)  [PUBLIC COPY: saare keys/order-ids/devices fake (anonymized) hain]",
+  "flat": {
+    "ALLKEYS/demo000000000000/LoginKey": "demo000000000000",
+    "ALLKEYS/demo000100000000/LoginKey": "demo000100000000",
+    "ALLKEYS/demo000200000000/LoginKey": "demo000200000000",
+    "ALLKEYS/demo000300000000/LoginKey": "demo000300000000",
+    "ALLKEYS/demo000400000000/LoginKey": "demo000400000000",
+    "ALLKEYS/demo000500000000/LoginKey": "demo000500000000",
+    "ALLKEYS/demo000600000000/LoginKey": "demo000600000000",
+    "ALLKEYS/demo000700000000/LoginKey": "demo000700000000"
+  },
+  "nested": {
+    "ALLKEYS": {
+      "demo000000000000": {
+        "LoginKey": "demo000000000000"
+      },
+      "demo000100000000": {
+        "LoginKey": "demo000100000000"
+      },
+      "demo000200000000": {
+        "LoginKey": "demo000200000000"
+      },
+      "demo000300000000": {
+        "LoginKey": "demo000300000000"
+      },
+      "demo000400000000": {
+        "LoginKey": "demo000400000000"
+      },
+      "demo000500000000": {
+        "LoginKey": "demo000500000000"
+      },
+      "demo000600000000": {
+        "LoginKey": "demo000600000000"
+      },
+      "demo000700000000": {
+        "LoginKey": "demo000700000000"
+      }
+    }
+  }
+}

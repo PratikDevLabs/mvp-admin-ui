@@ -1,0 +1,17 @@
+{
+  "note": "DevicesListData.php action=root (trimmed; real total 8412 entries, ~440KB)  [PUBLIC COPY: saare keys/order-ids/devices fake (anonymized) hain]",
+  "flat": {
+    "ALLDEV/demo000000000000/demo000000000000": "demo000000000000",
+    "ALLDEV/demo000100000000/demo000100000000": "demo000100000000"
+  },
+  "nested": {
+    "ALLDEV": {
+      "demo000000000000": {
+        "demo000000000000": "demo000000000000"
+      },
+      "demo000100000000": {
+        "demo000100000000": "demo000100000000"
+      }
+    }
+  }
+}
