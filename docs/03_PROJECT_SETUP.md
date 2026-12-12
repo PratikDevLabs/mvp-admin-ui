@@ -50,10 +50,18 @@ Owner aapka UI code apne project me merge karke signed APK banayega. Isliye:
 - `applicationId` (`com.mvp.admin`) aur package structure same rakhna aasan rehta hai
 - naye files/layouts/drawables apne naam se add kar sakte ho — merge ho jayenge
 
-## 4. CI
+## 4. CI / GitHub se test APK download
 
-Is public copy me CI workflow nahi hai (wo owner ke private repo me hai, jahan signing
-keystore use hota hai). Local build:
+`.github/workflows/build-debug-apk.yml` har push aur `main` ke liye pull request par debug APK
+build karta hai. Successful run ka `mvp-admin-debug-apk` artifact GitHub ke **Actions** tab se
+30 din tak download kiya ja sakta hai. ZIP extract karne ke baad `app-debug.apk` install karein.
+`workflow_dispatch` se workflow ko manually bhi run kiya ja sakta hai.
+
+Ye sirf debug/test APK hai, production keystore se signed release nahi. App live server se
+connect karti hai; sahi API secret configure karein aur delete/status/validity jaise actions
+sirf test key par chalayein, kyunki changes live data par asar kar sakte hain.
+
+Local build:
 
 ```bash
 ./gradlew assembleDebug

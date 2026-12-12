@@ -2,7 +2,7 @@
 
 > ℹ️ **PUBLIC UI-DEV COPY** — secrets/keystore/asli user-data nahi hai (samples anonymized).
 >
-> 🔗 **Repo:** https://github.com/kishank00172/mvp-admin-ui
+> 🔗 **Repo:** https://github.com/PratikDevLabs/mvp-admin-ui
 > (yahi content GitHub par bhi hai — zip ya repo, jo aasan lage)
 
 
@@ -33,3 +33,18 @@ project kaise build hota hai. UI ka faisla aapka hai.
 - **Abhi ka UI:** PIN lock → dashboard (Total/Active/Expired/Devices + 3 tabs: Keys, Devices, Logs).
   Dark Material 3 theme, Hinglish text.
 - **Kaam:** naya UI — design aur screen code.
+
+---
+
+## GitHub se preview APK download karein
+
+Har push par GitHub Actions debug APK build karta hai. Is branch ka build successful ho jaane ke baad:
+
+1. Repo ka **Actions** tab kholein aur **Build preview APK** ka sabse naya successful run select karein.
+2. **Artifacts** ke neeche `mvp-admin-debug-apk` ZIP download karein.
+3. ZIP extract karke phone par `app-debug.apk` install karein.
+
+Artifact 30 din tak available rahega. Ye sirf debug/test build hai, Play Store ya production release nahi.
+App live server se connect karti hai; source mein default API secret placeholder hai, isliye server
+access ke liye app mein sahi secret set karna hoga. Delete, status ya validity badalne wale actions
+live data par asar kar sakte hain — sirf test key par try karein.
